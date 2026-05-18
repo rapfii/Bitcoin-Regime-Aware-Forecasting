@@ -1,0 +1,32 @@
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Datasets and large files
+# Note: Uncomment if you want to ignore data
+# data/raw/*.csv
+# data/processed/*.csv
+# data/processed/*.json
+
+# Explicitly track models (do not ignore)
+!models/*.pkl
+!models/*.joblib
+!models/*.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
