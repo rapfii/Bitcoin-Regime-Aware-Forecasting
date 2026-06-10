@@ -232,12 +232,6 @@ bitcoin-regime-forecasting/
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — feel free to use, modify, and share.
-
----
-
 ## 🔬 Tier 10 Quantitative Analysis & Final Review
 
 To elevate this project from a standard machine learning implementation to an **institutional-grade quantitative research pipeline**, several critical architectural updates were implemented in the final iteration:
@@ -267,6 +261,12 @@ This synthesis of machine learning predictability with stringent quantitative ri
 **Rapfi**
 - GitHub: https://github.com/rapfii
 - LinkedIn: https://www.linkedin.com/in/raffi-khairan-hidayat
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — feel free to use, modify, and share.
 
 ---
 
